@@ -4,9 +4,6 @@ Visualise connections between Bangladesh’s 64 districts in R. Start with a tab
 
 [বাংলা নির্দেশিকা](README_Bangla.md) · [Excel example](Sample%20Input%20Format.xlsx) · [Map attribution](BOUNDARY_LICENSE.txt)
 
-> [!IMPORTANT]
-> All map scripts require `data/district_reference.csv`. The current repository includes the district polygons but is missing this lookup file. Obtain the matching reference table from the original project before running the scripts. A fresh download alone will stop with “Map data not found.”
-
 ![Example district map showing 19 sending districts connected to a single destination in Dhaka](Sample%20Output.png)
 
 *The lines connect district reference points. They show the relationship recorded in the input data and do not trace a physical transfer route.*
@@ -25,14 +22,14 @@ Visualise connections between Bangladesh’s 64 districts in R. Start with a tab
 ## Set up the project
 
 1. Download the full repository and keep the scripts and `data/` folder together. Open [BD_District_Money_Flow.Rproj](BD_District_Money_Flow.Rproj) in RStudio with **R 4.1 or later**.
-2. Restore `data/district_reference.csv`. The script expects 64 rows with unique `district_en` values matching the polygon names, plus `district_bn`, `aliases`, `longitude`, `latitude` and `boundary_name`. Separate alternative spellings with `|`. Coordinates must be numeric.
-3. Check both data files from the project root.
+2. Keep the [district reference table](data/district_reference.csv) and [district polygons](data/bd_district_polygons.csv.gz) in `data/`. Both files are included. The scripts read the copy in `data/`, so make any future updates there.
+3. From the project root, check that R can find both files.
 
 ```r
 file.exists(c("data/district_reference.csv", "data/bd_district_polygons.csv.gz"))
 ```
 
-Both results should be `TRUE`. On the first run, the scripts install missing packages from CRAN, including `readxl`, `dplyr`, `ggplot2` (3.4.0+), `ggrepel`, `openxlsx`, `stringi`, `plotly` and `htmlwidgets`.
+Both results should be `TRUE`. If either is `FALSE`, reopen the project from a fresh download and check that the `data/` folder is intact. On the first run, the scripts install missing packages from CRAN, including `readxl`, `dplyr`, `ggplot2` (3.4.0+), `ggrepel`, `openxlsx`, `stringi`, `plotly` and `htmlwidgets`.
 
 ## Example 1 · District pairs
 
