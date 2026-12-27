@@ -1,0 +1,34 @@
+Bundled map attribution and provenance
+
+Dataset: geoBoundaries gbOpen Bangladesh (BGD), ADM2, 64 districts.
+boundaryID: BGD-ADM2-16705992
+Original sources: Bangladesh Bureau of Statistics (BBS), OCHA ROAP.
+Reference year: 2020.
+Bundled upstream metadata build date: December 12, 2023.
+Retrieved: December 21, 2026.
+
+Source license: Creative Commons Attribution 3.0 Intergovernmental
+Organisations (CC BY 3.0 IGO).
+License text: https://creativecommons.org/licenses/by/3.0/igo/legalcode
+No endorsement by BBS, OCHA, geoBoundaries or any contributor is implied.
+
+Upstream geometry:
+https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/main/releaseData/gbOpen/BGD/ADM2/geoBoundaries-BGD-ADM2_simplified.geojson
+SHA-256: 7dbdb186f3b8af10417147a99859196fcd89c619fb5c6ac3804251fb6b449b6a
+
+Upstream metadata:
+https://github.com/wmgeolab/geoBoundaries/blob/main/releaseData/gbOpen/BGD/ADM2/geoBoundaries-BGD-ADM2-metaData.json
+Upstream source page:
+https://data.humdata.org/dataset/administrative-boundaries-of-bangladesh-as-of-2015
+
+Changes: supplied simplified GeoJSON converted into ordered polygon and ring
+CSV for plotting without sf/terra; coordinates rounded to 7 decimal places.
+English display names standardised. Bengali names and spelling aliases added.
+Display anchor points calculated inside the largest polygon of each district.
+These points represent districts and are not observed transaction locations.
+No official endorsement of the derived files is implied.
+
+Suggested database citation:
+Runfola, D., et al. (2020). geoBoundaries: A global database of political
+administrative boundaries. PLOS ONE, 15(4), e0231866.
+https://doi.org/10.1371/journal.pone.0231866
